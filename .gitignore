@@ -12,3 +12,12 @@ Thumbs.db
 # 例外：スキルに入れる空の書式（公開前チェックで中身を確認する）
 !plugins/*/skills/*/assets/resume-template.xlsm
 !plugins/*/skills/*/assets/career-template.docx
+.env
+.env.*
+!.env.example
+node_modules/
+.next/
+dist/
+supabase/.temp/
+.wrangler/
+.dev.vars

@@ -10,6 +10,12 @@ import sys
 from datetime import date, datetime
 from pathlib import Path
 
+for _stream in (sys.stdout, sys.stderr):
+    try:
+        _stream.reconfigure(encoding='utf-8')
+    except Exception:
+        pass
+
 from openpyxl import load_workbook
 
 SHEETS = {
@@ -54,8 +60,16 @@ def extract(path, name, ca=None):
         if len(candidates)>1:
             raise ValueError('Multiple candidate rows match; disambiguate by CA or inspect source rows.')
         if not candidates:
-            return {'candidate':name,'found':False,'source':'management workbook',
+            result={'candidate':name,'found':False,'source':'management workbook',
                     'message':'No matching candidate row; do not infer data from another person.'}
+            if all_candidates:
+                cas=sorted({str(row.get('担当CA') or '（空欄）') for row in all_candidates})
+                result['name_matches']=len(all_candidates)
+                result['ca_list']=cas
+                result['message']=(f'氏名は{len(all_candidates)}件一致しましたが、担当CA「{ca}」の行はありません。'
+                                   f'管理表の担当CA: {"、".join(cas)}。表記ゆれ（姓だけ・フルネーム等）か同姓同名の別人かを担当者に確認し、'
+                                   '確認前は他人の行を使わないこと。')
+            return result
         # The selection tab has no CA or stable person ID; a namesake is ambiguous.
         selection=(list(rows(wb['選考管理'],SHEETS['選考管理'],name))
                    if len(all_candidates)==1 else [])

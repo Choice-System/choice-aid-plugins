@@ -16,6 +16,11 @@
       "name": "choice-aid-application-documents",
       "source": "./plugins/choice-aid-application-documents",
       "description": "求職者のレジュメ・面接メモ・CAメモ・求職者管理表から、会社指定の書式で履歴書（Googleスプレッドシート）と職務経歴書（Googleドキュメント）の確認用ドラフトを作る"
+    },
+    {
+      "name": "choice-aid-progress-input",
+      "source": "./plugins/choice-aid-progress-input",
+      "description": "中途CAの日々の事実（面談予定・面接の結果・推薦判断・前日確認TEL・活動・選考の動き）を、求職者管理表の「入力受付」タブに1事実1行で書く。台帳への反映はシートのスクリプトが検査してから行う"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "name": "choice-aid-progress-input",
   "description": "中途CAの日々の事実（面談予定・面接の結果・推薦判断・前日確認TEL・活動・選考の動き）を、求職者管理表の「入力受付」タブに1事実1行で書く。台帳への反映はシートのスクリプトが検査してから行う",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
     "name": "choice aid AI推進"
   }

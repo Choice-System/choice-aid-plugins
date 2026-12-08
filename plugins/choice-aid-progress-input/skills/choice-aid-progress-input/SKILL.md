@@ -31,7 +31,7 @@ CAの言葉を、本番シートのスクリプトが読める行に直して入
 6. 数式を入れない（= + - @ で始めない）。電話・メール・住所・健康・家族・宗教・政治・出身は書かない。
 
 ## 手順
-**Step 0｜つながりを確かめる（会話の最初に1回）**：`references/sheet-target.md` のシートが読めるか・書けるかを見る。書けない時は「貼る方式」（Step 4b）。読めもしない時は、求職者ID（C-…）をCAに聞いて進む。導入は `references/env-chatgpt.md`／`references/env-claude.md`。
+**Step 0｜つながりを確かめる（会話の最初に1回）**：ChatGPTは Work モードで使う（Chat モードではこのスキルが読まれない）。`references/sheet-target.md` のシートが読めるか・書けるかを見る。書けない時は「貼る方式」（Step 4b）。読めもしない時は、求職者ID（C-…）をCAに聞いて進む。導入は `references/env-chatgpt.md`／`references/env-claude.md`。
 
 **Step 1｜まとめて読む（1回・読める時だけ）**：タブ全体は読まない。
 - 求職者管理表「案件管理」の A:C（求職者ID・求職者名・担当CA）
